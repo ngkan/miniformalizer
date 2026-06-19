@@ -1,0 +1,23 @@
+deepseek-v4-pro:
+  api_provider: deepseek
+  model_name: deepseek-v4-pro
+
+deepseek-v4-pro-max:
+  api_provider: deepseek
+  model_name: deepseek-v4-pro
+  reasoning_effort: max
+
+deepseek-v4-pro-high:
+  api_provider: deepseek
+  model_name: deepseek-v4-pro
+  reasoning_effort: high
+
+deepseek-v4-flash-max:
+  api_provider: deepseek
+  model_name: deepseek-v4-flash
+  reasoning_effort: max
+
+deepseek-v4-flash-high:
+  api_provider: deepseek
+  model_name: deepseek-v4-flash
+  reasoning_effort: high

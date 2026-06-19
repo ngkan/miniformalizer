@@ -1,0 +1,6 @@
+defaults:
+  - _self_
+  - models/all
+  - agents/default
+
+default_alias: ${oc.env:MINI_FORMALIZER_MODEL, deepseek-v4-pro}

@@ -1,0 +1,14 @@
+\begin{theorem}
+\uses{def:nat-add,MyNat}
+\label{MyNat.add_comm}
+\lean{MyNat.add_comm}
+
+\leanok
+For any natural numbers $a, b$, $a + b = b + a$.
+\end{theorem}
+\begin{proof}
+\uses{MyNat.zero_add,MyNat.succ_add}
+The base case follows from \cref{MyNat.zero_add}.
+
+The inductive case follows from \cref{MyNat.succ_add}.
+\end{proof}

@@ -1,0 +1,199 @@
+[{"type": "node",
+  "data":
+  {"title": null,
+   "statement":
+   {"usesLabels": [],
+    "uses": [],
+    "text": "Natural numbers.",
+    "latexEnv": "definition",
+    "excludesLabels": [],
+    "excludes": []},
+   "proof": null,
+   "notReady": false,
+   "name": "MyNat",
+   "location":
+   {"range":
+    {"pos": {"line": 7, "column": 0}, "endPos": {"line": 10, "column": 24}},
+    "module": "Example.MyNat"},
+   "latexLabel": "MyNat",
+   "hasLean": true,
+   "file": "/tmp/la-spike/Example/MyNat.lean",
+   "discussion": null}},
+ {"type": "node",
+  "data":
+  {"title": null,
+   "statement":
+   {"usesLabels": [],
+    "uses": [],
+    "text": "Natural number addition.",
+    "latexEnv": "definition",
+    "excludesLabels": [],
+    "excludes": []},
+   "proof": null,
+   "notReady": false,
+   "name": "MyNat.add",
+   "location":
+   {"range":
+    {"pos": {"line": 14, "column": 0}, "endPos": {"line": 21, "column": 28}},
+    "module": "Example.MyNat"},
+   "latexLabel": "def:nat-add",
+   "hasLean": true,
+   "file": "/tmp/la-spike/Example/MyNat.lean",
+   "discussion": null}},
+ {"type": "node",
+  "data":
+  {"title": null,
+   "statement":
+   {"usesLabels": [],
+    "uses": [],
+    "text":
+    "For any natural number $a$, $0 + a = a$, where $+$ is \\cref{def:nat-add}.",
+    "latexEnv": "theorem",
+    "excludesLabels": [],
+    "excludes": []},
+   "proof":
+   {"usesLabels": [],
+    "uses": [],
+    "text": "",
+    "latexEnv": "proof",
+    "excludesLabels": [],
+    "excludes": []},
+   "notReady": false,
+   "name": "MyNat.zero_add",
+   "location":
+   {"range":
+    {"pos": {"line": 23, "column": 0}, "endPos": {"line": 27, "column": 31}},
+    "module": "Example.MyNat"},
+   "latexLabel": "MyNat.zero_add",
+   "hasLean": true,
+   "file": "/tmp/la-spike/Example/MyNat.lean",
+   "discussion": null}},
+ {"type": "node",
+  "data":
+  {"title": null,
+   "statement":
+   {"usesLabels": [],
+    "uses": [],
+    "text": "For any natural numbers $a, b$, $(a + 1) + b = (a + b) + 1$.",
+    "latexEnv": "theorem",
+    "excludesLabels": [],
+    "excludes": []},
+   "proof":
+   {"usesLabels": [],
+    "uses": [],
+    "text": "",
+    "latexEnv": "proof",
+    "excludesLabels": [],
+    "excludes": []},
+   "notReady": false,
+   "name": "MyNat.succ_add",
+   "location":
+   {"range":
+    {"pos": {"line": 29, "column": 0}, "endPos": {"line": 34, "column": 7}},
+    "module": "Example.MyNat"},
+   "latexLabel": "MyNat.succ_add",
+   "hasLean": true,
+   "file": "/tmp/la-spike/Example/MyNat.lean",
+   "discussion": null}},
+ {"type": "node",
+  "data":
+  {"title": null,
+   "statement":
+   {"usesLabels": [],
+    "uses": [],
+    "text": "For any natural numbers $a, b$, $a + b = b + a$.",
+    "latexEnv": "theorem",
+    "excludesLabels": [],
+    "excludes": []},
+   "proof":
+   {"usesLabels": [],
+    "uses": [],
+    "text": "",
+    "latexEnv": "proof",
+    "excludesLabels": [],
+    "excludes": []},
+   "notReady": false,
+   "name": "MyNat.add_comm",
+   "location":
+   {"range":
+    {"pos": {"line": 36, "column": 0}, "endPos": {"line": 46, "column": 26}},
+    "module": "Example.MyNat"},
+   "latexLabel": "MyNat.add_comm",
+   "hasLean": true,
+   "file": "/tmp/la-spike/Example/MyNat.lean",
+   "discussion": null}},
+ {"type": "node",
+  "data":
+  {"title": null,
+   "statement":
+   {"usesLabels": [],
+    "uses": ["MyNat.add"],
+    "text": "Natural number multiplication.",
+    "latexEnv": "definition",
+    "excludesLabels": [],
+    "excludes": []},
+   "proof": null,
+   "notReady": false,
+   "name": "MyNat.mul",
+   "location":
+   {"range":
+    {"pos": {"line": 50, "column": 0}, "endPos": {"line": 53, "column": 38}},
+    "module": "Example.MyNat"},
+   "latexLabel": "MyNat.mul",
+   "hasLean": true,
+   "file": "/tmp/la-spike/Example/MyNat.lean",
+   "discussion": null}},
+ {"type": "node",
+  "data":
+  {"title": null,
+   "statement":
+   {"usesLabels": [],
+    "uses": [],
+    "text": "For any natural numbers $a, b$, $a * b = b * a$.",
+    "latexEnv": "theorem",
+    "excludesLabels": [],
+    "excludes": []},
+   "proof":
+   {"usesLabels": [],
+    "uses": [],
+    "text": "",
+    "latexEnv": "proof",
+    "excludesLabels": [],
+    "excludes": []},
+   "notReady": false,
+   "name": "MyNat.mul_comm",
+   "location":
+   {"range":
+    {"pos": {"line": 55, "column": 0}, "endPos": {"line": 57, "column": 62}},
+    "module": "Example.MyNat"},
+   "latexLabel": "MyNat.mul_comm",
+   "hasLean": true,
+   "file": "/tmp/la-spike/Example/MyNat.lean",
+   "discussion": null}},
+ {"type": "node",
+  "data":
+  {"title": "Taylor-Wiles",
+   "statement":
+   {"usesLabels": [],
+    "uses": ["MyNat.mul"],
+    "text": "Fermat's last theorem.",
+    "latexEnv": "theorem",
+    "excludesLabels": [],
+    "excludes": []},
+   "proof":
+   {"usesLabels": [],
+    "uses": ["MyNat.mul_comm"],
+    "text": "See \\cite{Wiles1995, Taylor-Wiles1995}.",
+    "latexEnv": "proof",
+    "excludesLabels": [],
+    "excludes": []},
+   "notReady": true,
+   "name": "MyNat.flt",
+   "location":
+   {"range":
+    {"pos": {"line": 61, "column": 0}, "endPos": {"line": 70, "column": 37}},
+    "module": "Example.MyNat"},
+   "latexLabel": "thm:flt",
+   "hasLean": true,
+   "file": "/tmp/la-spike/Example/MyNat.lean",
+   "discussion": 1}}]
